@@ -1,0 +1,16 @@
+Acquire-By-Hash: yes
+Date: Sat, 02 Jan 2027 16:34:12 +0000
+Label: SuisseTux
+Origin: SuisseTux
+MD5Sum:
+ de2fe0659250e8e06ac1c77be5509726            26871 Packages
+ 5e92142189e9fb5a914d0dac655d9413             8824 Packages.xz
+SHA1:
+ 82c06f389222616ed10a0d1a072c3aa9f3c8f103            26871 Packages
+ c5347421023e48a88e769cd251683c8541b9b46c             8824 Packages.xz
+SHA256:
+ aab3133ad3fd728e2575d5435ac016dce6b4146ca04d3bb316a751cd4f992503            26871 Packages
+ fa472c19a12a45d682b4c316289906254d45a04ad4a6496e01616b5c76be92ab             8824 Packages.xz
+SHA512:
+ fd64661026f6f152bb9e2916345fdfc5b67c844fca55542e2aefa392b36d80f924d22773d979c12e77be616c925fde4948cbeda168d269a1bd99ce5d674c7829            26871 Packages
+ d6c420536af542c37a1b1191e4c8ed6e6a83554f6928fe28f2eec68b2421a058b8b11c7becb2db5a11d9e34e1c39586359b7ceee2a6a64623add95624988c43b             8824 Packages.xz

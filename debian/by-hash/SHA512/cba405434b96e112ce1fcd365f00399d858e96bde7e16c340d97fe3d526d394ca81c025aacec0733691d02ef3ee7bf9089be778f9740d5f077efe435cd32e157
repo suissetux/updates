@@ -1,0 +1,504 @@
+Package: suicalendar
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 47104
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libwayland-client0, libwayland-egl1, libegl1, dbus-user-session, tzdata, xdg-utils, suissetux-boot
+Recommends: fonts-noto-core, xdg-desktop-portal, kwallet6 | gnome-keyring, mesa-vulkan-drivers
+Filename: ./suicalendar_1.0.202701011546_amd64.deb
+Size: 18259132
+MD5sum: a6e2e229416eee9c07532ab27e730723
+SHA1: 70567d7ca0c3cd262a24b5c55ba5a3946fcd6de0
+SHA256: 119e224c4aa52a38480be851fc21bbf8a5d858555091e15734de8e8379962042
+SHA512: 6298eb74b42757389e910becdf0c68126d25c9ed944ab52d70f9dc12539c5ac249d89a16e7d79c65474014a58fb56d2d8845a1967c654eae316b446a2c4499b8
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Kalender und Aufgaben (SuiCalendar)
+
+Package: suissetux-anmeldung
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 1136
+Depends: suissetux-boot, login, sddm (>= 0.21), kwin-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-effects, libqt6svg6, qt6-svg-plugins, suissetux-zeiger
+Filename: ./suissetux-anmeldung_1.0.202701011546_amd64.deb
+Size: 871410
+MD5sum: df53e27dc342440a58b064e0d40fa82d
+SHA1: 18cf4d9264f177526aec210b410c2096dc41a72d
+SHA256: 985cf534f52c28e9061342cc7d9587f05d062100419d9514cac77107b50cca62
+SHA512: cfe7309c57076ade0bd8da7372aaf293aa326e6d9f93754db016ff35a78fe7009b557f30f8bf77afa1c71a2eeea6497b666d53c150516a7610c19a32e4095101
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Anmeldebildschirm
+
+Package: suissetux-boot
+Architecture: amd64
+Version: 1.0.202701021155
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 10720
+Depends: suissetux-release, plymouth, plymouth-label, dracut, grub-common, efibootmgr, util-linux, sudo
+Filename: ./suissetux-boot_1.0.202701021155_amd64.deb
+Size: 4281492
+MD5sum: f6f5ffe3080831f751881543063366ef
+SHA1: 9713860a238ec7933653009ad8adf4f9de2783c4
+SHA256: e0cd218bbe1d3db6f1ce20339d8078fb848274baadba91dfbe061fd39e0a72da
+SHA512: 350a3c19cbd1b06c3fd8c447423460db00123d5d04c0a96bc73ba38803a90286f223a5c928b8acf344777581d9c1d86b48731ea64b556df57dcefcf64acb4fd7
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Startbild mit Passwortabfrage und Bootmenü
+
+Package: suissetux-cs9711
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 5288
+Depends: fprintd, libblas3 | libblas.so.3, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.68.0), libgusb2 (>= 0.2.4), liblapack3 | liblapack.so.3, libstdc++6 (>= 14), libtbb12 (>= 2021.4.0), zlib1g (>= 1:1.1.4)
+Filename: ./suissetux-cs9711_1.0.202701011546_amd64.deb
+Size: 1963560
+MD5sum: 44366fdf83afc1beb8bbf54a3bcd8186
+SHA1: 10a585c9c749420571de89c87cf74ceafa31662b
+SHA256: 2dc9803245de7e6a997d3d3e5925930da00a04899a76343ae21798f11d015545
+SHA512: 1a1bf1dda2079c0fe96d9007e4588be310177d04d3d86e172da879bc29fa19c0fe26b97d9cc930ddf47460032d05a2441c4be2a41b5d2e5e1db22349699a354b
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Treiber für den Fingerabdrucksensor CS9711
+
+Package: suissetux-dateien
+Architecture: amd64
+Version: 1.0.202701021011
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 6444
+Depends: libc6 (>= 2.41), libgcc-s1, libstdc++6, dolphin, kio-extras, kde-style-breeze, libqt6widgets6, libqt6dbus6, libqt6svg6, libqt6waylandclient6, libwayland-client0, libkf6configcore6, libkf6kiofilewidgets6, libkf6kiowidgets6, libkf6kiogui6, libkf6kiocore6, libkf6xmlgui6, libkf6solid6, libkf6service6, libkf6coreaddons6, libkf6widgetsaddons6, libkf6windowsystem6, dbus-user-session, xdg-user-dirs, 7zip, ark, cups-client, kdialog, wl-clipboard
+Recommends: suissetux-dialoge, gnome-disk-utility, kate, onlyoffice-desktopeditors, okular, gwenview, vlc, firefox, thunderbird, cups, suissetux-einstellungen, konsole
+Filename: ./suissetux-dateien_1.0.202701021011_amd64.deb
+Size: 2466392
+MD5sum: 8eac14a76ed944d012db83fd8b5f31b1
+SHA1: 68bf97d9ba06f271cbaaa8d4ade1de8e63436609
+SHA256: 6389fdf8e09a421ae201bf740ebe105fefb26bf8c445f9457204fec543277cfd
+SHA512: b48b2c0a84d810fede09bf2fbedf472ba034ee1cd68639653d132acf9a897ed3ba9eb2ad83854ded546384e3a02f71ed71ddcc23475557132d605baaaaba907b
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Rechtsklick-Menü, Drucken, Vorlagen und Standardprogramme für Dateien
+
+Package: suissetux-desktop
+Architecture: amd64
+Version: 1.0.202701021104
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 117672
+Depends: suissetux-release, suissetux-boot, suissetux-rahmen, suissetux-snap, suissetux-dateien, suissetux-zeiger, suissetux-klang, suissetux-designs, kde-cli-tools, udisks2, alsa-ucm-conf, alsa-topology-conf, alsa-utils, kwin-wayland, kwin-common, kwin-data, libglib2.0-bin, milou, libkscreenlocker6, sddm, xwayland, wl-clipboard, x11-xserver-utils, xsettingsd, sonnet6-plugins, libkf6wallet6, libkf6solid6, libkf6widgetsaddons6, libkf6windowsystem6, libkf6dbusaddons6, dbus-user-session, polkit-kde-agent-1, powerdevil, kded6, plasma-integration, breeze, kf6-breeze-icon-theme, librsvg2-common, xdg-desktop-portal, xdg-desktop-portal-kde, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-effects, libpulse0, libxkbcommon0, libc6, fastfetch
+Filename: ./suissetux-desktop_1.0.202701021104_amd64.deb
+Size: 70080446
+MD5sum: 3b3802f3181b4c4bf4b468b4f06f3088
+SHA1: aea39aef321a6b1209b9ec75dfad5a388618c89b
+SHA256: c613960f6894b6126bafb66040c280bfd2ae5c9adb94a5fc4ea404b1d0345bc6
+SHA512: a9b8ca649c91369027d1e731514fb02c62076557fe41c1a8ed988c63e19dd99821a3430771eb536c1707ac836716e7dcab219f88463231bbfd4c4009bf4b4446
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Desktop mit Taskleiste, Startmenü, Schnelleinstellungen und Sitzung
+
+Package: suissetux-dialoge
+Architecture: amd64
+Version: 1.0.202701021235
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 16776
+Provides: ssh-askpass
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libsmbclient0, polkitd (>= 126), polkit-kde-agent-1, dbus-user-session, qml6-module-org-kde-pipewire, qml6-module-org-kde-kquickcontrols
+Recommends: suissetux-desktop, suissetux-dateien, dolphin, avahi-daemon, pinentry-qt
+Suggests: kdialog, zenity
+Filename: ./suissetux-dialoge_1.0.202701021235_amd64.deb
+Size: 5637102
+MD5sum: 3a58e7a53b0f63824b17d94f3331a2d8
+SHA1: 256af9aa207c9da7831fee909e60cafe63e05c7c
+SHA256: 22e7397c35043a21ca5fbccfec0d6f2f14440a48cce0671be04c6849c7cd066f
+SHA512: c1d6eec08f1dc94a6ea16538e804e87de81277391927e12ec881d5ab82671a528903f8d42418f243a9d36664f727e5ae6e4b19f81ba177508df4a3df579fb829
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Passwortabfrage, Meldungen und Fragen im eigenen Stil
+
+Package: suissetux-einstellungen
+Architecture: amd64
+Version: 1.0.202701021126
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 42836
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libwayland-client0, libpulse0, dbus-user-session, suissetux-desktop, cryptsetup-bin, procps, iproute2, libkscreen-bin, kscreen, libkf6service-bin, powerdevil, passwd, util-linux, suissetux-schutzstand, xkb-data, tzdata, locales, apt, systemd, pciutils, pkexec, polkitd, xdg-desktop-portal, xdg-desktop-portal-gtk, libvulkan1, libglib2.0-bin, gsettings-desktop-schemas, dconf-gsettings-backend
+Recommends: mesa-vulkan-drivers, ddcutil, kdeconnect, sshfs, network-manager, bluez, power-profiles-daemon, upower, pipewire-bin, cups, cups-client, ufw, iproute2, polkit-kde-agent-1, suissetux-software
+Filename: ./suissetux-einstellungen_1.0.202701021126_amd64.deb
+Size: 17019292
+MD5sum: 9ad4a6e10b4588d3a6811a3cb0a60359
+SHA1: 66403de564e541ad7e20cc01f5667a5cc175596c
+SHA256: c446bafa390e0914f9b60f17cfa5c7e831981ebd01db411929f77c65d466073f
+SHA512: 86683a7efef7fb316fa79ec67343282b57f252b5d1b5a6319c255d05ecd3f2555d9c1cfbf866f9a87e96df7553ef748ea970f2cc0e4263afed20fe23a1be2698
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Einstellungen für Bildschirm, Ton, Aussehen, Internet, Geräte, Apps, Benutzer, Sicherheit und System
+
+Package: suissetux-fingerabdruck
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 3200
+Pre-Depends: sddm
+Depends: fprintd, libpam-fprintd, dbus, systemd, util-linux, libpam-runtime, libpam-modules, libpam0g, libgcc-s1, libc6 (>= 2.41), libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64
+Filename: ./suissetux-fingerabdruck_1.0.202701011546_amd64.deb
+Size: 1049740
+MD5sum: 99288c133c7f287e13b160340b52f4e1
+SHA1: 498d26427070a4188fb65581521b09ee6b0698e6
+SHA256: 3713e919517004c859bae9f07eaa4c494e362f6206b750cc90bfb74e99cb9cac
+SHA512: 07e3ebad81498f022fc7005921bbf8e94fb42534125213ae28a9e558de0271cbb08435c9f8f48d88a2b383430ffff0f2813d0594b1c0f25d20b1314cdbe4ab0c
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Anmeldung am Desktop mit Fingerabdruck, Passwort als Ausweg
+
+Package: suissetux-geraetesuche
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 348
+Depends: ufw, ipset, iptables, libc6
+Filename: ./suissetux-geraetesuche_1.0.202701011546_amd64.deb
+Size: 191336
+MD5sum: 7bac3e84719db1d3114e4465c3c8ee8f
+SHA1: 92c51128c90a6e551726eb20d42e3954b87319ae
+SHA256: 013f91ecb81914469e698df6b97d92deda868b50eced88914e2cac5e72a9708d
+SHA512: f92480604f71bec594b65a05c558c0c950ee9e28404338ef5dd055d6ada025c1a165784208c9a39d15654328ece4e3c47905955145be83785631d16095c01718
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Scanner und Drucker im Netzwerk trotz Firewall finden
+
+Package: suissetux-klang
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 4092
+Depends: pipewire-bin, wireplumber
+Filename: ./suissetux-klang_1.0.202701011546_amd64.deb
+Size: 3453438
+MD5sum: 33b040b5c1c054cec3bff19d429414fa
+SHA1: 9e81b2d0e1821bfee378d8d2d25f9f4ce7de3f37
+SHA256: 45ab58acdf8d0e5985d8b5aba1da4fdeaf2f8993b6d815fb20d0a9324a7cad64
+SHA512: f279ff2841277714172ffad862f668a9fe02fea9635cc8f166e3d9ba30658d8760b3931d3fa0d88d6f9d580a9b8a195a6208c5f171f58882ac0923f8f46341ef
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Systemklänge
+
+Package: suissetux-kwin-6.8.4-3
+Architecture: amd64
+Version: 6.8.4-3
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 245208
+Depends: libacl1 (>= 2.2.23), libavif16 (>= 1.2.1), libb2-1 (>= 0.98.1), libbrotli1 (>= 0.6.0), libbz2-1.0, libc6 (>= 2.38), libcanberra0 (>= 0.2), libdbus-1-3 (>= 1.10), libdisplay-info2 (>= 0.2.0), libdouble-conversion3 (>= 2.0.0), libdrm2 (>= 2.4.119), libegl1, libeis1 (>= 1.3.901), libepoxy0 (>= 1.5.2), libevdev2 (>= 0.9.1), libffi8 (>= 3.4), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 12), libglib2.0-0t64 (>= 2.46.0), libglx0, libgomp1 (>= 4.9), libharfbuzz0b (>= 2.1.1), libice6 (>= 1:1.0.0), libicu76 (>= 76.1-1~), libimath-3-1-29t64 (>= 3.1.12), libimobiledevice-1.0-6 (>= 1.3.0), libinput10 (>= 1.27.1), libjpeg62-turbo (>= 1.3.1), libjxl0.11 (>= 0.9.2), liblcms2-2 (>= 2.4), liblzma5 (>= 5.4.0), libmd4c0 (>= 0.2.7), libmount1 (>= 2.26.2), libmtdev1t64 (>= 1.0.8), libopenexr-3-1-30 (>= 3.2.12), libopengl0, libopenjp2-7 (>= 2.2.0), libpam0g (>= 0.99.7.1), libpcre2-16-0 (>= 10.22), libpipewire-0.3-0t64 (>= 1.3.81), libplist-2.0-4 (>= 2.3.0), libpng16-16t64 (>= 1.6.46), libraw23t64 (>= 0.21.1), libsm6 (>= 2:1.2.6), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libsystemd0 (>= 220), libtiff6 (>= 4.7.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libwebpmux3 (>= 1.5.0), libx11-6, libx11-xcb1, libxcb-composite0, libxcb-cursor0 (>= 0.0.99), libxcb-dri3-0 (>= 1.13), libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-present0, libxcb-randr0 (>= 1.12), libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinput0 (>= 1.17.0), libxcb-xkb1, libxcb1 (>= 1.8), libxcursor1 (>> 1.1.2), libxcvt0 (>= 0.1.0), libxext6, libxfixes3, libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 1.0.0), libxss1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.0), libcap2-bin, xwayland, kwin-wayland, kwin-data, qml6-module-org-kde-kirigami
+Filename: ./suissetux-kwin-6.8.4-3_6.8.4-3_amd64.deb
+Size: 68609682
+MD5sum: d52dd17545e3f608e602a35d3dabafc6
+SHA1: 71a5f3c39dbd646e0831b873081f7a1c050aea6e
+SHA256: af7ff8b309cf42328d9eb05b17a07da1dd5579bfa9a106acf1556e35a33dbc4a
+SHA512: f08b2dd7b442e910fe30ad97d5ddb212df5d7bd17c42a6a7dc45b308302e40a929099c3d78a27a173de4b594a0f4c76b28532736d702516c5315082121cfee40
+Description: SuisseTux: KWin 6.8.4, abgeschlossen unter /opt/suissetux-kwin/6.8.4-3
+
+Package: suissetux-kwin
+Architecture: amd64
+Version: 6.8.4-3
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 8
+Depends: suissetux-kwin-6.8.4-3 (= 6.8.4-3), suissetux-desktop
+Filename: ./suissetux-kwin_6.8.4-3_amd64.deb
+Size: 1276
+MD5sum: a24b86ceaac21cb60076996847979e81
+SHA1: 9c345cc1523d195660373aa7bbae3022c4e42e17
+SHA256: 45e7c6418d0c5c1784380f0a98157dc5dd3245d5047362d5737a42c49344446e
+SHA512: 99346f9e736c4aa6b5f0bbf43064ba16266c99db237e3345013b1b3d790e18aca93c2a0c5c06b0406df8f3b0b36e6d682c63db02237d0a3d45a254460b163a8a
+Description: SuisseTux: neustes KWin als zusätzliche Sitzung
+
+Package: suissetux-rahmen
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 380
+Depends: libkdecorations3-6, libkf6coreaddons6, libqt6gui6, libqt6dbus6, kwin-style-breeze, suissetux-boot
+Filename: ./suissetux-rahmen_1.0.202701011546_amd64.deb
+Size: 121576
+MD5sum: 5ee7fa2437cddffac370bfb71f8e5b31
+SHA1: 5952ea9d3f632cd2aa142bce6ae2977316006cd4
+SHA256: 09adb8187c16a17f6010978b53b20ac84ea9dfdd3758811f0ca24c38e28fa615
+SHA512: ee70d7ff8d3ef7e600e32b7980fa91fe4ceb18a8c040019d57a8ed8380c71e0045166ec196a42c9e5f7728967ae518351b02c268babe5211e3123ff1a84e4ec7
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Fensterrahmen, hell und dunkel
+
+Package: suissetux-rechner
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 22872
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libwayland-client0, libvulkan1
+Recommends: suissetux-desktop, mesa-vulkan-drivers, fonts-noto-core
+Filename: ./suissetux-rechner_1.0.202701011546_amd64.deb
+Size: 9108852
+MD5sum: 3285804a1da2bea91f878649b6f9476c
+SHA1: 5a07a57a0200ccf9cd73405196269ebf9a834758
+SHA256: 1123bcda379b83903807d1a8a95d413e67fdbc8528df74c2d24ebfebd2eebcb9
+SHA512: a924f780ba070e7af71ad2d509ade4c5d1ddaa2d085530ed5f11a19d8b9f31ee9ce9a45d554b568ce8fd3819bf60aba659b3403fc89a22e85b9e1f1277d29c74
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Sui-Calc, Taschenrechner mit Grafik, Programmierer, Umrechnern und Währungen
+
+Package: suissetux-release
+Architecture: amd64
+Version: 1.0.202701021118
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 368
+Depends: ca-certificates
+Filename: ./suissetux-release_1.0.202701021118_amd64.deb
+Size: 41824
+MD5sum: 61cf0e9e8f5646583afdd780ede497e0
+SHA1: 847b9cb984e7a6ba1c92003f6be0b4f3b0e08bd9
+SHA256: 9b50779bc5c13b7af2e6597718220b0eb8f5a55ff808fda7040cb676efdf025d
+SHA512: 87df70b4f3d87f6a5ebf3dcf183ad8cde3a62f51840918f6c8bddc3a4738c59748d0053be9d118bd21fb97cb6526b883b978e96dad22016d788fbbffda227216
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Systemname, Paketquellen und Grundeinstellungen
+
+Package: suissetux-scanner
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 33416
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libwayland-client0, libvulkan1, libsane1, poppler-utils, cups-client, xdg-desktop-portal, xdg-utils, wl-clipboard, dbus-user-session
+Recommends: suissetux-desktop, mesa-vulkan-drivers, sane-airscan, tesseract-ocr, tesseract-ocr-deu, tesseract-ocr-fra, tesseract-ocr-ita, tesseract-ocr-eng, avahi-daemon
+Filename: ./suissetux-scanner_1.0.202701011546_amd64.deb
+Size: 14017748
+MD5sum: 59ff52b3b6b2f59c1b68badf3d561446
+SHA1: 9079c5aefa0e1db2b41316033427510da185fd5c
+SHA256: 6b339f2fac826dd321a98f889f516a704d7085bf2dc91eceb54e347da9718b8e
+SHA512: 2fcf690095cd799b992406d93f9f094dc4aa25198d4ce89669c149c64c492df052114b7b75e1cf66689e3baf332ebafc798c69c96c27c6ec24afd671a94342f0
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Sui-Scanner, Dokumente scannen und als PDF oder Bild speichern (beruht auf NAPS2)
+
+Package: suissetux-schluessel
+Architecture: amd64
+Version: 1.0.202701020930
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 1196
+Depends: cryptsetup-bin, dracut, fido2-tools, libfido2-1, libnotify-bin, systemd-cryptsetup, util-linux
+Filename: ./suissetux-schluessel_1.0.202701020930_amd64.deb
+Size: 366062
+MD5sum: b09476fbd86310d8af2593b8c278e45d
+SHA1: 3ecb4d5258d5c06312b2a55eee8c957bad6ff7fd
+SHA256: f19a04e3afeaea321c8174a0ccb53f51cea98149a58f945d2154dbb21a337364
+SHA512: e76efccc22e2c890af2f0249b1e04528c70a5ac31ae42ef347de20574dc308d7c69fe102f2fe378a180b546808157ab26aef231d6d2d7382544f639380b8cf6c
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Festplatte mit einem FIDO2-Sicherheitsschlüssel jeder Marke entsperren, Passwort als Ausweg
+
+Package: suissetux-schutz
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 184
+Depends: apparmor (>= 4.1)
+Filename: ./suissetux-schutz_1.0.202701011546_amd64.deb
+Size: 15538
+MD5sum: 57b8f15f58f6c6ff71404cf057832629
+SHA1: 2e5aadf870bec676840e085ab251f9a7e9a2c5df
+SHA256: d25bc1f299f8256a46b697c7bad7e418d1b73d411e536965ae56b771417baa9a
+SHA512: e62b50fb6a6d23b5c3b2908b6f2e105eccdf552721bd51f91506a79ac53d19e0bc1e9520f020b3b535408c8ec0aaac295f9f89055ec8e53d568ec7c3835e7ca7
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Schutzprofile für die eigenen Programme
+
+Package: suissetux-schutzstand
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 5836
+Depends: libc6 (>= 2.41), libgcc-s1, dbus-user-session, polkitd, systemd
+Recommends: apparmor, suissetux-schutz, suissetux-desktop
+Filename: ./suissetux-schutzstand_1.0.202701011546_amd64.deb
+Size: 2251156
+MD5sum: b3cfbe1bf94eaf8606dcc70bab56d999
+SHA1: c8ad4f68fdd3fb25c8cff4064a5406ede304268e
+SHA256: 7df33802e186e26a0e7f7633060d3e970c8940f608c35eff6d8271c58d8ebc31
+SHA512: 214b0a3859c4a891d8a6a185a414f5836fe31aae1197a0851a6219f360a1049e2e362977f4478a0ba6a415621210b16d3ed4e428a9cfaeccf802ef802760138f
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: erkennt AppArmor und Antivirenprogramme und zeigt ihren Stand
+
+Package: suissetux-snap
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 1968
+Depends: kwin-wayland, plasma-desktoptheme, qml6-module-org-kde-kirigami, qml6-module-qtquick-effects, qml6-module-qtquick-window
+Filename: ./suissetux-snap_1.0.202701011546_amd64.deb
+Size: 862300
+MD5sum: e84b25b12536ae45c9ab90bf3a92e893
+SHA1: 0e7cde6fd97b882d16e92d731d6504f2f12d7f2b
+SHA256: 422547aac71158addb30d815fbeb40433a372a2731d7ab312b92fadfeea6db8a
+SHA512: 982ac04aaf3ebbae0054f6b86a9a077a8b0271e10cedbbe042377f2e73bb0de73a485159369b0a79dc461d5d20b084a32c1f6b61a7eef7ef47c912167fa0ec89
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Fenster andocken
+
+Package: suissetux-software
+Architecture: amd64
+Version: 1.0.202701021136
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 44584
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libwayland-client0, libwayland-egl1, libegl1, dbus-user-session, polkitd, suissetux-release, flatpak, libfuse2t64, fuse3, gpg, gpgv, shared-mime-info, appstream, apt-config-icons, apt-config-icons-large, xdg-utils
+Recommends: fwupd, polkit-kde-agent-1, xdg-desktop-portal, mesa-vulkan-drivers, fonts-noto-core
+Filename: ./suissetux-software_1.0.202701021136_amd64.deb
+Size: 17870830
+MD5sum: fae0b798bea87c3e0a57b31b59b2d0c3
+SHA1: 82969d66d65cb3d9838f2e449a5723b6e8d3f352
+SHA256: fde3dba9d320f2c382fd6b8ec66c1dfcac9f4ea619a7670b6e84a573638b9d07
+SHA512: 90d5217338a9cbe1655e785417c730149235056c50b8f4e5e602387f38d7699c4493c47cc8b3d433338865a3ede578fc4a4c3779b9d5198c871f2109dc64cf47
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Sui-Software, Apps finden, installieren und aktualisieren
+
+Package: suissetux-staende
+Architecture: amd64
+Version: 1.0.202701021104
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 780
+Depends: suissetux-boot, btrfs-progs, grub-common, util-linux, udisks2
+Filename: ./suissetux-staende_1.0.202701021104_amd64.deb
+Size: 389700
+MD5sum: 05f0dc944fdcdaef7f25330dc874fa18
+SHA1: fc8f5dc8b09c44be171c884330dcd62df2abf9b7
+SHA256: 099b732222a45e8e15802b0d9810f5edab4e8bfbae03e9433831dff5e8d5aab7
+SHA512: cd1447fd1c95a246d3637c711f87a75b3fa5f97918910fdff062c4e255e9b154df2c46ad04a7ddb247df7ab36a3cd5142413468a511adde2ed2a9155d9f1930a
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: frühere Stände, Geprüfter Stand und Werkzustand auf Btrfs
+
+Package: suissetux-startwaechter
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 416
+Depends: libnotify-bin
+Filename: ./suissetux-startwaechter_1.0.202701011546_amd64.deb
+Size: 230270
+MD5sum: 4a854ebdbe1a540576ac0b1ae1c34532
+SHA1: f955ecf1e03f670d63ce4671b3f99a6f7e8b1c52
+SHA256: 68e70b9720983d0be4b81a8ebbab69147fbf656376b459849ea6d83211e3a295
+SHA512: 9606d10e70751a61d6c50372ee308efdac69e71f6a2442d98dbd02d320011705c12cc6dbaa0cb32a855c5a3ab907121614ac364fe2a2077b0266f88293d53aae
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: warnt bei veränderten Startdateien
+
+Package: suissetux-systeminfo
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 30472
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libwayland-client0, libvulkan1, dbus-user-session, polkitd, pci.ids, usb.ids, distro-info-data, mesa-utils, kmod, udisks2
+Recommends: suissetux-desktop, mesa-vulkan-drivers, network-manager, bluez, fwupd, suissetux-software, fonts-noto-core
+Filename: ./suissetux-systeminfo_1.0.202701011546_amd64.deb
+Size: 11536264
+MD5sum: e6801a052a339cd57a5dd403123a852d
+SHA1: be0df2a2e5de5ec3b2c499c62b95c3ea3c807236
+SHA256: 0564159dd886e15cd25aef4d65a8d7259fd025c83791b6db05ff343d24ed25ff
+SHA512: 81af4f0f7d554a8d06e9d1e5b68ecf7135c70062b2df9d07c4ad48e719d7faa005d472a8dd35b80576f89c51df592d1ec4200d5f32dcc3f79d4e0d4053626bb0
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Sui-Systeminfo, Hardware, Messwerte und laufende Programme
+
+Package: suissetux-video
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 748
+Depends: nvidia-vaapi-driver (>= 0.0.18), dkms, mokutil, openssl, libva2, libc6
+Filename: ./suissetux-video_1.0.202701011546_amd64.deb
+Size: 256650
+MD5sum: 56c498d498ad4759a1226e6af890a277
+SHA1: f2937d855ee18707aa11d7a0baaf614b91beec88
+SHA256: 8d43376c4eec14373a48a9ba795ac3d687d02c6c1bba9daa2d0262eb0eb48db0
+SHA512: 7c7abd24ec4eda098bd8dbc87bb50f48f1a56254cbaf8cc40470fa226578ea93dceca5a31a98178b6b0faa48d0790762918f534abc625cb054f0f9ee019d28f8
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Kernelmodul, Freigabe bei Secure Boot und Videobeschleunigung für NVIDIA-Karten
+
+Package: suissetux-werbeschutz
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 2808
+Depends: libc6 (>= 2.41), libgcc-s1, systemd, polkitd, pkexec
+Filename: ./suissetux-werbeschutz_1.0.202701011546_amd64.deb
+Size: 1170556
+MD5sum: 90f5df51b1d8097f0e563d9a356e997f
+SHA1: 321c7cc371c52a3b48e8752622a82a977db05f0c
+SHA256: 90d04777c30ced518b60f21b69c10fe627545efdd6426e93f5dc19782728951b
+SHA512: fee8f205f1549a18594c4b1d72e1bf6011ef4eb1ac764c6848063a2c7fdd1afb26fe880cb6cc7ea9c9851c7c4f3bb2233b77beb6044c85059422d88a75302ef5
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: sperrt Werbung und Tracker mit einer täglich erneuerten Liste
+
+Package: suissetux-willkommen
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 25736
+Depends: libc6 (>= 2.41), libgcc-s1, libxkbcommon0, libwayland-client0, libvulkan1
+Recommends: suissetux-desktop, suissetux-einstellungen, mesa-vulkan-drivers, fonts-noto-core
+Filename: ./suissetux-willkommen_1.0.202701011546_amd64.deb
+Size: 10025266
+MD5sum: faae5544d9d29264f4b4114d27fcf339
+SHA1: 11661c57d6c78d240ea55b076438748467e57d0f
+SHA256: 89ad5ce977eccc78f925faa9257ce531cd451b459326ee51ab6a92d1238b1744
+SHA512: c869f6a2a23ec87b450e835466aac2678c883b47b0363cb695a69a3a86e700601413767c26db5cd8886fb675cdf540206f6bd7f7dcf0b1b38b1204b84b5f1f22
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Begrüssung, Rundgang und erste Schritte
+
+Package: suissetux-zeiger
+Architecture: amd64
+Version: 1.0.202701011546
+Priority: optional
+Section: misc
+Maintainer: SuisseTux <suissetux@localhost>
+Installed-Size: 25072
+Depends: breeze-cursor-theme
+Filename: ./suissetux-zeiger_1.0.202701011546_amd64.deb
+Size: 682890
+MD5sum: a1022bf19a9e92e1248af97f4d5db149
+SHA1: 95dddace17cc37d30a9ef015caa64fa66ef4bd69
+SHA256: 0cb7c29e1d2e08c17d8cddcfabb24502ac23a9affb154a586414b71732a44d29
+SHA512: 9cbe614e23eb2514f0a8348b9acf90aaa62b2cfd243589157396d6fe62e9bf5cfebf3c78d678eb02edd5b26b41991e413264cdcc07797909fcf40934e55126e1
+Homepage: https://github.com/suissetux/suissetux
+Description: SuisseTux: Mauszeiger
+
